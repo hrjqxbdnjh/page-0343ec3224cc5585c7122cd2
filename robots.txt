@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.myj6666.com/sitemap.xml
